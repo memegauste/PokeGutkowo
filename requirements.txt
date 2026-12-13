@@ -1,4 +1,4 @@
-Django==6.1.2
+Django==6.1.4
 djangorestframework==3.18.3
 # Required only to load the historical 0001 migration; CKEditor 4 is not served.
 django-ckeditor==6.7.4
