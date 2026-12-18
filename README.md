@@ -10,12 +10,13 @@ Aplikacja mająca na celu zrzeszenie gutkowiańskich graczy PokemonGO.\
 ## Wymagania
 
 - Python **3.15.1** zarządzany przez **pyenv** (plik `.python-version`).
-- Node.js **22.12+** i npm. Lokalnie sprawdzono Node.js 26.12.1 / npm 11.20.0.
-- Django **6.1.2**, Django REST Framework **3.18.3**.
-- React **19.3.1**, React Router **7.18.4**, Bootstrap **5.3.8**.
-- Vite **8.3.5** zamiast Create React App, Vitest **5.0.5** do testów interfejsu.
+- Node.js **22.x od 22.22.2**, **24.x od 24.15.0** lub **26+** i npm.
+  Lokalnie sprawdzono Node.js 26.15.1 / npm 11.21.3.
+- Django **6.1.4**, Django REST Framework **3.18.3**.
+- React **19.3.1**, React Router **7.18.8**, Bootstrap **5.3.9**.
+- Vite **8.4.4** zamiast Create React App, Vitest **5.1.2** do testów interfejsu.
 
-Zależności bezpośrednie są przypięte do wersji sprawdzonych 26.10.2026.
+Zależności bezpośrednie są przypięte do wersji sprawdzonych 18.12.2026.
 `frontend/package-lock.json` przechowuje komplet zależności npm.
 
 ## Instalacja
@@ -108,4 +109,4 @@ zatrzymaj serwer developerski frontendu).
   aktualny zestaw pytest / pytest-cov / Ruff. Aktualne narzędzia developerskie są
   w `requirements_dev.txt`.
 
-Lokalną weryfikację wykonano na macOS 27.0.1, Pythonie 3.15.1 z pyenv oraz SQLite.
+Lokalną weryfikację wykonano na macOS 27.3, Pythonie 3.15.1 z pyenv oraz SQLite.
