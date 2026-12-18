@@ -10,7 +10,7 @@ from pokegutkowo.models import Settings
 
 class PlayerSerializer(serializers.ModelSerializer):
     """Player Serializer."""
-    
+
     class Meta:  # noqa: D106
         model = Player
         fields = '__all__'

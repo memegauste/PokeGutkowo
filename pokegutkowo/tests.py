@@ -39,7 +39,10 @@ def test_posts_api_serializes_author_and_orders_newest_first(client, player):
     response = client.get(reverse('posts_view'))
     assert response.status_code == 200
     assert response.json() == [
-        {'id': new.pk, 'title': 'Najnowszy', 'context': '<strong>Nowy</strong>', 'author': 'Trener'},
+        {
+            'id': new.pk, 'title': 'Najnowszy',
+            'context': '<strong>Nowy</strong>', 'author': 'Trener',
+        },
         {'id': old.pk, 'title': 'Pierwszy', 'context': '<p>Cześć!</p>', 'author': 'Trener'},
     ]
 
