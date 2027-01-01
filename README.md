@@ -14,7 +14,7 @@ Aplikacja mająca na celu zrzeszenie gutkowiańskich graczy PokemonGO.\
   Lokalnie sprawdzono Node.js 26.15.1 / npm 11.21.3.
 - Django **6.1.4**, Django REST Framework **3.18.3**.
 - React **19.3.1**, React Router **7.18.8**, Bootstrap **5.3.9**.
-- Vite **8.4.4** zamiast Create React App, Vitest **5.1.2** do testów interfejsu.
+- Vite **8.4.6** zamiast Create React App, Vitest **5.1.2** do testów interfejsu.
 
 Zależności bezpośrednie są przypięte do konkretnych wersji.
 `frontend/package-lock.json` przechowuje komplet zależności npm.
