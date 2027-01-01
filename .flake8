@@ -1,6 +1,10 @@
 [flake8]
 max-line-length = 99
-exclude =   migrations,
-            celery_local.py,
-            settings_local.py
-            manage.py
+extend-exclude =
+    migrations,
+    celery_local.py,
+    settings_local.py,
+    manage.py,
+    .venv,
+    venv,
+    node_modules
